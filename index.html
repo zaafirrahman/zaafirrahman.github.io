@@ -76,6 +76,14 @@
   .skill-group-label { font-size:10px; color:var(--accent); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:10px; }
   .skill-tags { display:flex; flex-wrap:wrap; gap:6px; }
   .skill-tag { font-size:11px; color:var(--muted); background:var(--bg3); border:1px solid var(--border); padding:3px 8px; border-radius:2px; }
+  .skills-more { margin-top:10px; }
+  .skills-more > summary { list-style:none; display:inline-flex; align-items:center; gap:8px; cursor:pointer; font:inherit; font-size:11px; color:var(--muted); background:var(--bg2); border:1px solid var(--border); padding:6px 12px; border-radius:2px; transition:color 0.2s,border-color 0.2s; user-select:none; }
+  .skills-more > summary::-webkit-details-marker { display:none; }
+  .skills-more > summary:hover { color:var(--accent); border-color:var(--accent-border); }
+  .skills-more > summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .skills-more > summary::before { content:'+'; color:var(--accent); display:inline-block; width:8px; text-align:center; }
+  .skills-more[open] > summary::before { content:'\2212'; }
+  .skills-more > .skills-grid { margin-top:10px; }
 
   /* WORK EXPERIENCE */
   .work-list { display:flex; flex-direction:column; gap:1px; background:var(--border); border:1px solid var(--border); border-radius:4px; overflow:hidden; }
@@ -199,11 +207,10 @@
       <div class="name-label">/ portfolio &amp; résumé</div>
       <h1 class="name">Aulya Az<br><span>Zaafirrahman</span></h1>
       <p class="tagline">
-        Industrial Systems & AI enthusiast with a background in Agroindustrial Engineering, 
-        focused on data-driven decision making, quantitative modeling, and computer vision. 
-        Passionate about building analytical tools and solving complex system problems. 
-        Currently teaching coding while preparing for next opportunities, 
-        aiming to advance research in Industrial and Supply Chain Systems.
+        Industrial engineer working at the intersection of optimization, machine learning, and software.
+        I build decision-support systems and analytical tools, from quantitative models to computer vision pipelines,
+        turning messy operational problems into systems that actually run.
+        Currently pursuing postgraduate research in industrial systems and teaching programming on the side.
       </p>
     </div>
     <div class="header-right">
@@ -253,7 +260,7 @@
       <!-- <div class="info-cell"><div class="info-label">Institution</div><div class="info-value"><a href="https://tip.ub.ac.id/en/" target="_blank">Brawijaya University, Malang</a></div></div> -->
       <div class="info-cell"><div class="info-label">Field of study</div><div class="info-value">Industrial Engineering</div></div>
       <!-- <div class="info-cell"><div class="info-label">Graduated</div><div class="info-value">2024</div></div> -->
-      <div class="info-cell"><div class="info-label">Origin</div><div class="info-value">Medan, North Sumatera</div></div>
+      <div class="info-cell"><div class="info-label">Domicile</div><div class="info-value">Bandung, West Java</div></div>
       <div class="info-cell"><div class="info-label">Place & Date of Birth</div><div class="info-value">Bogor, 8 September 2002</div></div>
       <div class="info-cell"><div class="info-label">Email</div><div class="info-value">zaafir123rahman@gmail.com</div></div>
       <div class="info-cell"><div class="info-label">Contact</div><div class="info-value">+62 815 8482 4947</div></div>
@@ -265,41 +272,33 @@
     <div class="section-header"><span class="section-tag">Skills &amp; Stack</span><div class="section-line"></div><span class="section-num">02</span></div>
     <div class="skills-grid">
       <div class="skill-group">
-        <div class="skill-group-label">Soft Skills</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Systems Thinking</span><span class="skill-tag">Decision Making</span><span class="skill-tag">Leadership</span><span class="skill-tag">Problem Solving</span><span class="skill-tag">Adaptability</span><span class="skill-tag">Time Management</span>
-        </div>
-      </div>
-      <div class="skill-group">
         <div class="skill-group-label">Industrial &amp; Operations</div>
         <div class="skill-tags">
-          <span class="skill-tag">Operations Research</span><span class="skill-tag">Production Planning</span><span class="skill-tag">Quality Management</span><span class="skill-tag">Work Measurement</span><span class="skill-tag">Techno-Economics</span><span class="skill-tag">ISO 31000</span>
+          <span class="skill-tag">Operations Research</span><span class="skill-tag">Production Planning</span><span class="skill-tag">Inventory Control</span><span class="skill-tag">Quality Management (SNI/ISO)</span><span class="skill-tag">Work Measurement</span><span class="skill-tag">Techno-Economic Analysis</span><span class="skill-tag">Risk Management</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-label">Languages</div>
+        <div class="skill-group-label">Quantitative &amp; Optimization</div>
         <div class="skill-tags">
-          <span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span><span class="skill-tag">SQL</span><span class="skill-tag">HTML/CSS</span><span class="skill-tag">R</span><span class="skill-tag">PHP</span>
+          <span class="skill-tag">Mixed-Integer Linear Programming</span><span class="skill-tag">Optimization under Uncertainty</span><span class="skill-tag">Decision-Focused Learning</span><span class="skill-tag">Statistical Modeling</span><span class="skill-tag">Simulation</span><span class="skill-tag">Decision Support Systems</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-label">Frameworks & Web</div>
+        <div class="skill-group-label">Programming &amp; ML</div>
         <div class="skill-tags">
-          <span class="skill-tag">React 19</span><span class="skill-tag">Vite</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">shadcn/ui</span><span class="skill-tag">PWA</span><span class="skill-tag">WebAssembly</span>
+          <span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span class="skill-tag">R</span><span class="skill-tag">JavaScript</span><span class="skill-tag">PyTorch</span><span class="skill-tag">Scikit-learn</span><span class="skill-tag">Pandas</span><span class="skill-tag">NumPy</span><span class="skill-tag">ONNX</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-label">Data &amp; ML</div>
+        <div class="skill-group-label">Soft Skills</div>
         <div class="skill-tags">
-          <span class="skill-tag">PyTorch</span><span class="skill-tag">Transformers (ViT)</span><span class="skill-tag">ONNX</span><span class="skill-tag">Pandas</span><span class="skill-tag">Scikit-learn</span><span class="skill-tag">NumPy</span>
+          <span class="skill-tag">Systems Thinking</span><span class="skill-tag">Decision Making</span><span class="skill-tag">Leadership</span><span class="skill-tag">Problem Solving</span><span class="skill-tag">Adaptability</span>
         </div>
       </div>
-      <div class="skill-group">
-        <div class="skill-group-label">Infrastructure &amp; Tools</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Supabase</span><span class="skill-tag">Cloudflare Pages</span><span class="skill-tag">GitHub Actions</span><span class="skill-tag">Git</span><span class="skill-tag">HuggingFace</span><span class="skill-tag">Kaggle</span>
-        </div>
-      </div>
+    </div>
+    <details class="skills-more">
+      <summary>Other skills</summary>
+      <div class="skills-grid">
       <div class="skill-group">
         <div class="skill-group-label">3D Model &amp; Game Engine</div>
         <div class="skill-tags">
@@ -309,10 +308,11 @@
       <div class="skill-group">
         <div class="skill-group-label">Graphic Design &amp; Video</div>
         <div class="skill-tags">
-          <span class="skill-tag">Illustrator</span><span class="skill-tag">Photoshop</span><span class="skill-tag">Corel Draw</span><span class="skill-tag">GIMP</span><span class="skill-tag">Lightroom</span><span class="skill-tag">Premiere</span>
+          <span class="skill-tag">Illustrator</span><span class="skill-tag">Photoshop</span><span class="skill-tag">Corel Draw</span><span class="skill-tag">Artcraft</span><span class="skill-tag">GIMP</span><span class="skill-tag">Lightroom</span><span class="skill-tag">Premiere</span>
         </div>
       </div>
-    </div>
+      </div>
+    </details>
   </div>
 
   <!-- 03 WORK EXPERIENCE -->
@@ -383,8 +383,8 @@
           <br>Bandung, West Java · 2026 – Present
         </div>
         <div class="edu-thesis" style="background:var(--bg2)">
-          <div class="edu-thesis-label">Specialization</div>
-          <div class="edu-thesis-title">Industrial Systems &amp; Value Chain (Sistem Industri dan Rantai Nilai) — focusing on quantitative modeling and optimization across manufacturing and supply chain systems, bridging operations research with data-driven decision making.</div>
+          <div class="edu-thesis-label">Thesis (Ongoing)</div>
+          <div class="edu-thesis-title">Decision-Focused Learning with Calibrated Probabilistic Outputs for Integrated Berth and Quay Crane Allocation under Time Uncertainty</div>
         </div>
       </div>
     </div>
@@ -414,6 +414,21 @@
     <div class="section-header"><span class="section-tag">Featured Projects</span><div class="section-line"></div><span class="section-num">05</span></div>
     <div class="featured-projects-stack">
       <div class="featured-project">
+        <div class="featured-label">Research Tool · 2026</div>
+        <div class="featured-name">SLR Protocol</div>
+        <div class="featured-desc">An AI-assisted workspace for systematic literature review based on the PRISMA protocol. Upload journal PDFs and AI extracts structured data from each article, while you make the INCLUDE/EXCLUDE decisions manually across two screening stages. Included articles are synthesized into themes, contradictions, research gaps, and topic maps; co-occurrence networks and system maps are computed directly from the extracted data.</div>
+        <div class="featured-stats">
+          <div class="fstat"><span class="fstat-val">PRISMA</span><span class="fstat-lbl">Protocol</span></div>
+          <div class="fstat"><span class="fstat-val">2-stage</span><span class="fstat-lbl">Manual Screening</span></div>
+          <div class="fstat"><span class="fstat-val">5</span><span class="fstat-lbl">Topic Map</span></div>
+          <div class="fstat"><span class="fstat-val">&lt;3 min</span><span class="fstat-lbl">Per 50-Article</span></div>
+        </div>
+        <div class="featured-links">
+          <a href="https://repo-tmi.pages.dev/riset/slr-protocol" target="_blank" class="featured-link">Open SLR Protocol →</a>
+        </div>
+        <img class="fp-icon" src="assets/fp6.png" alt="">
+      </div>
+      <div class="featured-project secondary">
         <div class="featured-label">Market Intelligence · 2026</div>
         <div class="featured-name">Quant Radar System</div>
         <div class="featured-desc">A signal-first, statistics-driven pipeline for identifying high-probability swing trading opportunities in the US stock market. Covers 738 listed stocks across NASDAQ, NYSE, and more — running automated scans daily after market close, from universe screening to execution simulation.</div>
@@ -461,26 +476,9 @@
         <img class="fp-icon" src="assets/fp3.png" alt="">
       </div>
       <div class="featured-project secondary">
-        <div class="featured-label">Healthcare System · 2026</div>
-        <div class="featured-name">Klinik Sehat Management System</div>
-        <div class="featured-desc">A full-stack clinic management ecosystem (for my father's business) built with a "Zero-Cost Infrastructure" philosophy. Features a professional patient portal, automated financial reporting, medical record management, and instant PDF generation for lab results and invoices. Built to scale for small-to-medium medical practices with encrypted database security via RLS.</div>
-        <div class="featured-stats">
-          <div class="fstat"><span class="fstat-val">React 19</span><span class="fstat-lbl">Latest Tech</span></div>
-          <div class="fstat"><span class="fstat-val">Supabase</span><span class="fstat-lbl">Backend-as-Service</span></div>
-          <div class="fstat"><span class="fstat-val">Zero</span><span class="fstat-lbl">Infra Cost</span></div>
-          <div class="fstat"><span class="fstat-val">Cloudflare</span><span class="fstat-lbl">Serverless pages</span></div>
-          <div class="fstat"><span class="fstat-val">PWA</span><span class="fstat-lbl">Native Feel</span></div>
-        </div>
-        <div class="featured-links">
-          <a href="https://klinikbekamsehat.pages.dev" target="_blank" class="featured-link">Live System →</a>
-          <a href="https://github.com/zaafirrahman/klinik-bekam-sehat" target="_blank" class="featured-link">GitHub ↗</a>
-        </div>
-        <img class="fp-icon" src="assets/fp4.png" alt="">
-      </div>
-      <div class="featured-project secondary">
         <div class="featured-label">Educational Technology · 2026</div>
         <div class="featured-name">Math Arena</div>
-        <div class="featured-desc">Interactive mathematics learning platform with dual portals — free public access covering 8 core topics from elementary to high school (Number Foundations, Algebra, Geometry, Trigonometry, Statistics, Calculus), plus a private Algonova Students portal with personalized lesson plans. Each lesson features concept summaries, worked examples, timed drills, and practice exercises.</div>
+        <div class="featured-desc">Interactive mathematics learning platform with dual portals — free public access covering 8 core topics from elementary to high school (Number Foundations, Algebra, Geometry, Trigonometry, Statistics, Calculus), plus a private Students portal with personalized lesson plans. Each lesson features concept summaries, worked examples, timed drills, and practice exercises.</div>
         <div class="featured-stats">
           <div class="fstat"><span class="fstat-val">8++</span><span class="fstat-lbl">Topics</span></div>
           <div class="fstat"><span class="fstat-val">4-stage</span><span class="fstat-lbl">Lesson Flow</span></div>
@@ -554,11 +552,11 @@
   <div class="section">
     <div class="section-header"><span class="section-tag">Projects</span><div class="section-line"></div><span class="section-num">08</span></div>
     <div class="projects-grid">
+      <a href="https://klinikbekamsehat.pages.dev" target="_blank" class="project-item">
+        <div class="project-lang">React · Supabase · Healthcare System</div><div class="project-name">Klinik Sehat Management System</div><div class="project-year">2026</div>
+      </a>
       <a href="https://www.kaggle.com/datasets/zaafirrahman/arabica-beans" target="_blank" class="project-item">
         <div class="project-lang">Dataset · Kaggle</div><div class="project-name">Arabica Beans Quality Dataset</div><div class="project-year">2024</div>
-      </a>
-      <a href="https://drive.google.com/drive/folders/1L0P5GmpFLZqK4S6ZzddyfaOnCFxTzlo3?usp=sharing" target="_blank" class="project-item">
-        <div class="project-lang">Industrial Capstone Project</div><div class="project-name">CARROTENODUST<br>Hair Powder Factory Blueprint</div><div class="project-year">2023</div>
       </a>
       <a href="https://drive.google.com/drive/folders/1edrjstCWCmZbohxxyg0Y7-1v8Z6P7HM8?usp=sharing" target="_blank" class="project-item">
         <div class="project-lang">Python · R · Data Mining</div><div class="project-name">Noodle Flavor &amp; Texture Classifier</div><div class="project-year">2023</div>
